@@ -1,0 +1,84 @@
+import { motion } from 'framer-motion'
+import { card, easePremium, stagger } from './motion.js'
+
+export default function Footer() {
+  return (
+    <footer className="relative overflow-hidden bg-[rgb(var(--color-background))]">
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent" />
+      <div className="pointer-events-none absolute inset-0 -z-10">
+        <div className="stars absolute inset-0 opacity-[0.22]" />
+        <div className="absolute inset-0 bg-[radial-gradient(90%_90%_at_50%_0%,rgba(120,210,255,0.08)_0%,rgba(0,0,0,0)_60%)]" />
+      </div>
+
+      <motion.div
+        className="mx-auto max-w-6xl px-4 py-14 md:py-16"
+        initial="hidden"
+        whileInView="show"
+        viewport={{ once: true, amount: 0.22 }}
+        variants={stagger}
+      >
+        <div className="grid gap-10 md:grid-cols-12 md:items-start">
+          <motion.div variants={card} className="md:col-span-4">
+            <a
+              href="https://saint-mersie.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              className="focus-ring inline-flex items-start gap-4 rounded-3xl"
+              aria-label="Saint Mersie — перейти на сайт автора"
+            >
+              <div className="rounded-2xl border border-white/12 bg-white/5 p-3 shadow-[var(--shadow-md)] backdrop-blur-md transition-colors hover:bg-white/6">
+                <img
+                  src="/brand/saint-mersie-logo.png"
+                  alt="Saint Mersie"
+                  className="h-12 w-12 object-contain"
+                  loading="lazy"
+                />
+              </div>
+
+              <div>
+                <p className="text-[11px] font-medium tracking-[0.22em] text-white/55">DESIGN BY</p>
+                <p
+                  className="mt-2 optimus-signature text-3xl font-semibold tracking-[0.22em] text-white drop-shadow-[0_0_18px_rgba(140,200,255,0.20)] md:text-4xl"
+                  style={{ fontWeight: 600 }}
+                >
+                  SAINT MERSIE
+                </p>
+              </div>
+            </a>
+          </motion.div>
+
+          <motion.div variants={card} className="md:col-span-4 md:text-center">
+            <p className="text-[11px] font-semibold tracking-[0.22em] text-white/60">ВОСТОК‑1</p>
+            <p className="mt-3 text-sm leading-6 text-white/72">
+              Первый полёт человека в космос
+              <span className="mx-2 text-white/25">•</span>
+              12 апреля 1961
+            </p>
+            <p className="mt-6 text-[11px] font-medium tracking-[0.2em] text-white/50">
+              Made for School №158
+            </p>
+          </motion.div>
+
+          <motion.div variants={card} className="md:col-span-4 md:text-right">
+            <p className="text-[11px] font-medium tracking-[0.22em] text-white/55">DIGITAL ARCHIVE</p>
+            <div className="mt-4 space-y-2 text-sm leading-6 text-white/70">
+              <p>Space heritage</p>
+              <p>Yuri Gagarin mission</p>
+              <p>Curated collection</p>
+            </div>
+          </motion.div>
+        </div>
+
+        <motion.div
+          variants={card}
+          className="mt-12 flex flex-col gap-4 border-t border-white/10 pt-8 md:flex-row md:items-center md:justify-between"
+          transition={{ duration: 1.0, ease: easePremium }}
+        >
+          <p className="text-xs tracking-wide text-white/55">© Saint Mersie</p>
+          <p className="text-xs tracking-wide text-white/50">Rise as the Saint</p>
+        </motion.div>
+      </motion.div>
+    </footer>
+  )
+}
+
