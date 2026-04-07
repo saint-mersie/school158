@@ -27,12 +27,21 @@ export default function Footer() {
               aria-label="Saint Mersie — перейти на сайт автора"
             >
               <div className="rounded-2xl border border-white/12 bg-white/5 p-3 shadow-[var(--shadow-md)] backdrop-blur-md transition-colors hover:bg-white/6">
-                <img
-                  src="/brand/saint-mersie-logo.png"
-                  alt="Saint Mersie"
-                  className="h-12 w-12 object-contain"
-                  loading="lazy"
-                />
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="-19 -19 598 598"
+                  className="h-12 w-12 shrink-0 text-white"
+                  aria-hidden
+                >
+                  <g fill="currentColor" transform="translate(280 280) scale(0.72) translate(-280 -280)">
+                    <rect x="250" y="20" width="60" height="520" />
+                    <rect x="20" y="250" width="520" height="60" />
+                    <rect x="185" y="20" width="190" height="35" />
+                    <rect x="185" y="505" width="190" height="35" />
+                    <rect x="20" y="185" width="35" height="190" />
+                    <rect x="505" y="185" width="35" height="190" />
+                  </g>
+                </svg>
               </div>
 
               <div className="text-center sm:text-left">

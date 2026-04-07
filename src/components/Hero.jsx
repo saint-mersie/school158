@@ -67,18 +67,6 @@ export default function Hero() {
                     aria-label="Saint Mersie logo"
                     role="img"
                   >
-                    <g transform="translate(280 280) scale(1.068) translate(-280 -280)">
-                      <rect
-                        x="0.5"
-                        y="0.5"
-                        width="559"
-                        height="559"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="1"
-                        vectorEffect="non-scaling-stroke"
-                      />
-                    </g>
                     <g fill="currentColor" transform="translate(280 280) scale(0.5) translate(-280 -280)">
                       <rect x="250" y="20" width="60" height="520" />
                       <rect x="20" y="250" width="520" height="60" />
