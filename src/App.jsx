@@ -12,6 +12,7 @@ import LegacySection from './components/LegacySection.jsx'
 import GallerySection from './components/GallerySection.jsx'
 import ArtifactsSection from './components/ArtifactsSection.jsx'
 import FactsSection from './components/FactsSection.jsx'
+import GagarinUzbekistanSection from './components/GagarinUzbekistanSection.jsx'
 import Footer from './components/Footer.jsx'
 
 export default function App() {
@@ -50,6 +51,7 @@ export default function App() {
           <QuoteSection />
           <FactsSection />
           <LegacySection />
+          <GagarinUzbekistanSection />
           <GallerySection />
           <ArtifactsSection />
         </section>
