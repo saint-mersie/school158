@@ -23,7 +23,7 @@ export default function Footer() {
               href="https://saint-mersie.vercel.app/"
               target="_blank"
               rel="noreferrer"
-              className="focus-ring inline-flex items-start gap-4 rounded-3xl"
+              className="focus-ring inline-flex w-full flex-col items-center gap-4 rounded-3xl sm:flex-row sm:items-start"
               aria-label="Saint Mersie — перейти на сайт автора"
             >
               <div className="rounded-2xl border border-white/12 bg-white/5 p-3 shadow-[var(--shadow-md)] backdrop-blur-md transition-colors hover:bg-white/6">
@@ -35,10 +35,10 @@ export default function Footer() {
                 />
               </div>
 
-              <div>
+              <div className="text-center sm:text-left">
                 <p className="text-[11px] font-medium tracking-[0.22em] text-white/55">DESIGN BY</p>
                 <p
-                  className="mt-2 optimus-signature text-3xl font-semibold tracking-[0.22em] text-white drop-shadow-[0_0_18px_rgba(140,200,255,0.20)] md:text-4xl"
+                  className="mt-2 break-words optimus-signature text-2xl font-semibold tracking-[0.18em] text-white drop-shadow-[0_0_18px_rgba(140,200,255,0.20)] sm:text-3xl sm:tracking-[0.22em] md:text-4xl"
                   style={{ fontWeight: 600 }}
                 >
                   SAINT MERSIE

@@ -20,10 +20,30 @@ export default function Header() {
         <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md">
           <div className="flex items-center justify-between px-4 py-3 md:px-6">
             <a
-              href="#top"
-              className="focus-ring inline-flex items-center gap-2 rounded-xl px-2 py-1 text-[11px] font-semibold tracking-[0.22em] text-white/80"
+              href="https://saint-mersie.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              className="focus-ring inline-flex items-center gap-3 rounded-xl px-2 py-1 text-[11px] font-semibold tracking-[0.18em] text-white/80 hover:text-white/95"
+              aria-label="Made by Saint Mersie — перейти на сайт"
             >
-              ВОСТОК‑1
+              <span className="inline-flex h-7 w-7 items-center justify-center rounded-md border border-white/12 bg-white/5 p-1 shadow-[var(--shadow-sm)] backdrop-blur-md text-white">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="-19 -19 598 598"
+                  className="h-full w-full"
+                  aria-hidden="true"
+                >
+                  <g fill="currentColor" transform="translate(280 280) scale(0.72) translate(-280 -280)">
+                    <rect x="250" y="20" width="60" height="520" />
+                    <rect x="20" y="250" width="520" height="60" />
+                    <rect x="185" y="20" width="190" height="35" />
+                    <rect x="185" y="505" width="190" height="35" />
+                    <rect x="20" y="185" width="35" height="190" />
+                    <rect x="505" y="185" width="35" height="190" />
+                  </g>
+                </svg>
+              </span>
+              <span className="whitespace-nowrap">Made by Saint Mersie</span>
             </a>
 
             <nav className="hidden items-center gap-1 md:flex" aria-label="Разделы">

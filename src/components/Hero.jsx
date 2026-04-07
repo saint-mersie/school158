@@ -19,7 +19,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-transparent to-black/55" />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-6xl px-4 pb-12 pt-28 md:pb-20 md:pt-32">
+      <div className="relative z-10 mx-auto max-w-6xl px-4 pb-12 pt-24 sm:pt-28 md:pb-20 md:pt-32">
         <motion.div
           className="mx-auto max-w-3xl text-center"
           initial="hidden"
@@ -32,7 +32,7 @@ export default function Hero() {
 
           <motion.h1
             variants={card}
-            className="mt-4 text-balance text-4xl font-semibold leading-[1.02] tracking-[-0.03em] text-white md:text-6xl"
+            className="mt-4 text-balance text-3xl font-semibold leading-[1.06] tracking-[-0.03em] text-white sm:text-4xl md:text-6xl"
           >
             Добро пожаловать домой, землянин
           </motion.h1>
@@ -46,7 +46,7 @@ export default function Hero() {
 
           <motion.div variants={card} className="mx-auto mt-8 w-full max-w-xl">
             <div className="rounded-2xl border border-white/12 bg-white/6 px-4 py-3 shadow-[var(--shadow-md)] backdrop-blur-md">
-              <div className="flex items-center justify-between gap-4">
+              <div className="flex flex-col items-center justify-between gap-3 sm:flex-row sm:gap-4">
                 <div className="flex items-center gap-3">
                   <div className="h-2 w-2 rounded-full bg-white/55 shadow-[0_0_0_6px_rgba(255,255,255,0.06)]" />
                   <a
@@ -63,7 +63,7 @@ export default function Hero() {
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     viewBox="-19 -19 598 598"
-                    className="h-6 w-6 text-white/80"
+                    className="h-6 w-6 text-white/80 sm:h-6 sm:w-6"
                     aria-label="Saint Mersie logo"
                     role="img"
                   >
