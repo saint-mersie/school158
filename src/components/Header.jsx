@@ -2,10 +2,12 @@ import { motion } from 'framer-motion'
 import { easePremium } from './motion.js'
 
 const nav = [
+  { href: '#top', label: 'Главная' },
   { href: '#mission', label: 'Миссия' },
   { href: '#timeline', label: 'Хронология' },
   { href: '#legacy', label: 'Значение' },
   { href: '#gallery', label: 'Галерея' },
+  { href: '#artifacts', label: 'Экспонаты' },
 ]
 
 export default function Header() {
@@ -58,14 +60,20 @@ export default function Header() {
               ))}
             </nav>
 
-            <div className="md:hidden">
-              <a
-                href="#mission"
-                className="focus-ring rounded-full px-3 py-2 text-xs font-medium tracking-wide text-white/70 hover:bg-white/5 hover:text-white/90"
-              >
-                Миссия
-              </a>
-            </div>
+            <nav
+              className="flex items-center gap-1 overflow-x-auto [-ms-overflow-style:none] [scrollbar-width:none] md:hidden [&::-webkit-scrollbar]:hidden"
+              aria-label="Разделы"
+            >
+              {nav.map((item) => (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  className="focus-ring shrink-0 rounded-full px-3 py-2 text-xs font-medium tracking-wide text-white/70 hover:bg-white/5 hover:text-white/90"
+                >
+                  {item.label}
+                </a>
+              ))}
+            </nav>
           </div>
         </div>
       </div>

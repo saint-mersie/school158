@@ -17,7 +17,7 @@ export default function Footer() {
         viewport={{ once: true, amount: 0.22 }}
         variants={stagger}
       >
-        <div className="grid gap-10 md:grid-cols-12 md:items-start">
+        <div className="grid gap-10 text-center md:grid-cols-12 md:items-start md:text-left">
           <motion.div variants={card} className="md:col-span-4">
             <a
               href="https://saint-mersie.vercel.app/"
@@ -68,7 +68,7 @@ export default function Footer() {
             </p>
           </motion.div>
 
-          <motion.div variants={card} className="md:col-span-4 md:text-right">
+          <motion.div variants={card} className="text-center md:col-span-4 md:text-right">
             <p className="text-[11px] font-medium tracking-[0.22em] text-white/55">DIGITAL ARCHIVE</p>
             <div className="mt-4 space-y-2 text-sm leading-6 text-white/70">
               <p>Space heritage</p>
@@ -80,7 +80,7 @@ export default function Footer() {
 
         <motion.div
           variants={card}
-          className="mt-12 flex flex-col gap-4 border-t border-white/10 pt-8 md:flex-row md:items-center md:justify-between"
+          className="mt-12 flex flex-col items-center gap-4 border-t border-white/10 pt-8 text-center md:flex-row md:justify-between md:text-left"
           transition={{ duration: 1.0, ease: easePremium }}
         >
           <p className="text-xs tracking-wide text-white/55">© Saint Mersie</p>
